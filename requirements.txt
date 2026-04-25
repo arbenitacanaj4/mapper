@@ -1,4 +1,4 @@
 youtube-transcript-api
-openai
+google-genai
 streamlit
 python-dotenv
