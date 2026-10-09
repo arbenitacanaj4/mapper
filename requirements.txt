@@ -1,4 +1,9 @@
-youtube-transcript-api
-google-genai
-streamlit
-python-dotenv
+google-genai>=1.0,<2.0
+networkx>=3.3,<4.0
+pydantic>=2.7,<3.0
+pytest>=8.2,<9.0
+python-dotenv>=1.0,<2.0
+pyvis>=0.3,<0.4
+ruff>=0.6,<1.0
+streamlit>=1.36,<2.0
+youtube-transcript-api>=1.0,<2.0
