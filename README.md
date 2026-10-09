@@ -25,10 +25,6 @@ Long educational videos are hard to review after watching. A normal transcript i
 - Pytest tests with mocked transcript and Gemini calls.
 - GitHub Actions workflow for linting and tests.
 
-## Screenshots
-
-Screenshots are not committed yet. Run the app locally with `streamlit run app.py` and capture the main input screen, concept tab, and graph tab.
-
 ## Architecture
 
 ```mermaid
